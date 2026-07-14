@@ -1,0 +1,10 @@
+node_modules
+.env
+.env.*
+dist
+!.env.example
+build
+/src/generated
+.vscode
+dump.sql
+.vercel
